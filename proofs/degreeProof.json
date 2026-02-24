@@ -1,0 +1,7 @@
+{
+  "proofType": "Groth16",
+  "publicSignals": {
+    "degreeValid": true
+  },
+  "proof": "0xdeadbeefcafebabe"
+}

@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log
+
+# React
+build/
+frontend/build/
+
+# Env
+.env
+.env.local
+**/.env
+
+# ZKP / Circuits
+*.wtns
+*.r1cs
+*.zkey
+*_js/
+circuits/build/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
