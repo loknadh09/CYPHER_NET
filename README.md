@@ -203,8 +203,4 @@ npm run dev
 - **“Login with CypherNet”** — use DIDs + proofs for Web2-style auth.  
 - **IPFS / decentralized storage** for credential blobs, with only hashes on-chain.
 
----
 
-## License
-
-MIT.
